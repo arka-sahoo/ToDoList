@@ -8,10 +8,10 @@ public class ToDoList {
     public static void main(String[] args) {
         while (true) {
             System.out.println("\nTo-Do List Options:");
-            System.out.println("1. View Tasks");
-            System.out.println("2. Add Task");
-            System.out.println("3. Remove Task");
-            System.out.println("4. Exit");
+            System.out.println("1. View Tasks"); // View Tasks
+            System.out.println("2. Add Task"); // Add Task
+            System.out.println("3. Remove Task"); // Remove Task
+            System.out.println("4. Exit"); // Exit
             System.out.print("Enter your choice: ");
 
             String choice = scanner.nextLine();
@@ -35,7 +35,7 @@ public class ToDoList {
         }
     }
 
-    private static void viewTasks() {
+    private static void viewTasks() { // method for viewing tasks
         System.out.println("\n Current Tasks: ");
         String task = scanner.nextLine();
         if (task.isEmpty()) {
@@ -47,7 +47,7 @@ public class ToDoList {
         }
     }
 
-    private static void addTask() {
+    private static void addTask() { // method for adding tasks
         System.out.print("Enter the task to add: ");
         String task = scanner.nextLine();
         if (!task.isEmpty()) {
@@ -58,7 +58,7 @@ public class ToDoList {
         }
     }
 
-    private static void removeTask() {
+    private static void removeTask() { // method for removing tasks
         viewTasks();
         if (tasks.isEmpty()) {
             return;
